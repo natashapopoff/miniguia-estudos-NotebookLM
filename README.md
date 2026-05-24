@@ -234,4 +234,4 @@ Com isso, fechamos o ciclo: desenhamos a loja conceitualmente, normalizamos para
 ### 💡 Prompts Reutilizáveis para Revisão
 Caso eu (ou outra pessoa) queira revisar este tema futuramente no NotebookLM, estes prompts são eficientes:
 1. *"Gere um quiz de 5 perguntas de múltipla escolha sobre Linguagem SQL com base no glossário."*
-2. *"Explique o conceito de Constraints, Subconsultas e Views como se eu fosse um iniciante, 
+2. *"Explique o conceito de Constraints, Subconsultas e Views como se eu fosse pra uma criança. 
