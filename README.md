@@ -1,4 +1,4 @@
-# 📚 Miniguia de Estudos: [Insira o Tema Principal do seu Notebook]
+# 📚 Miniguia de Estudos: Estudo sobre Banco de Dados
 
 Este repositório contém o Caderno Temático desenvolvido como parte do desafio da DIO, explorando o uso da Inteligência Artificial (Google NotebookLM) como ferramenta de curadoria e aprendizagem ativa.
 
